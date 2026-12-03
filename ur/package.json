@@ -1,0 +1,20 @@
+{
+  "name": "dictionary-ur",
+  "version": "2.0.0",
+  "description": "Urdu spelling dictionary (Wiktionary-derived)",
+  "license": "CC-BY-SA-4.0 AND BSD-3-Clause",
+  "source": "https://kaikki.org/dictionary/Urdu/",
+  "keywords": [
+    "dictionary",
+    "ur",
+    "hunspell",
+    "myspell",
+    "spelling",
+    "urdu"
+  ],
+  "type": "module",
+  "files": [
+    "index.aff",
+    "index.dic"
+  ]
+}

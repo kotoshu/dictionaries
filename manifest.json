@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-18T02:02:10Z",
+  "generated_at": "2026-12-03T01:56:50Z",
   "repo_version": "v1",
   "resource_count": 287,
   "language_count": 96,
@@ -2262,14 +2262,16 @@
       "sha256": "80d186a72d6882a37e923807748498c65110f14eff488efbe4c635f190d813ef",
       "language": "ur",
       "type": "spelling",
-      "license": "SEE LICENSE IN license"
+      "license": "CC-BY-SA-4.0 AND BSD-3-Clause",
+      "source": "https://kaikki.org/dictionary/Urdu/"
     },
     "ur/index.dic": {
-      "size": 142648,
-      "sha256": "3423038f840cd17e3fd9345c8bff1ece80cf6aa1c315336769956c49d865f667",
+      "size": 279228,
+      "sha256": "acde1102834ec8acbb8a4149d27cff8195a301cf61afd944d32869317ee530a6",
       "language": "ur",
       "type": "spelling",
-      "license": "SEE LICENSE IN license"
+      "license": "CC-BY-SA-4.0 AND BSD-3-Clause",
+      "source": "https://kaikki.org/dictionary/Urdu/"
     },
     "vi/index.aff": {
       "size": 1081,
