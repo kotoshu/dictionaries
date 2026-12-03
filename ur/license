@@ -1,0 +1,8 @@
+The dictionary package scaffolding is released under BSD-3-Clause.
+
+The word list (index.dic) is derived from the English Wiktionary (Urdu
+language entries) via the kaikki.org machine-readable extract and is released
+under the Wiktionary content license, Creative Commons Attribution-ShareAlike
+4.0 International (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/).
+Attribution: Wiktionary contributors, https://en.wiktionary.org/.
+See https://en.wiktionary.org/wiki/Wiktionary:Copyrights.
