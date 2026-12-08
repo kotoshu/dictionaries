@@ -1,0 +1,23 @@
+{
+  "name": "dictionary-pt-br",
+  "version": "1.0.0",
+  "description": "Portuguese (Brazilian) spelling dictionary",
+  "license": "(LGPL-3.0 OR MPL-2.0)",
+  "keywords": [
+    "dictionary",
+    "hunspell",
+    "myspell",
+    "brazilian",
+    "portuguese",
+    "pt-BR",
+    "spelling"
+  ],
+  "repository": "http://pt-br.libreoffice.org/projetos/projeto-vero-verificador-ortografico/",
+  "author": "Raimundo Santos Moura <raimundo.smoura@gmail.com>",
+  "files": [
+    "index.aff",
+    "index.dic",
+    "license",
+    "readme.md"
+  ]
+}

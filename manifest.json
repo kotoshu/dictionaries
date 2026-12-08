@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T01:56:50Z",
+  "generated_at": "2026-12-08T23:40:15Z",
   "repo_version": "v1",
   "resource_count": 287,
   "language_count": 96,
@@ -1889,13 +1889,17 @@
       "size": 951916,
       "sha256": "9ad79006c062addb4c0973599e98ac3ef67a8894f1bea531917e68874e1a0982",
       "language": "pt-BR",
-      "type": "spelling"
+      "type": "spelling",
+      "license": "(LGPL-3.0 OR MPL-2.0)",
+      "source": "http://pt-br.libreoffice.org/projetos/projeto-vero-verificador-ortografico/"
     },
     "pt-BR/index.dic": {
       "size": 4417079,
       "sha256": "6f4573d9c15d117ef07e4185dadaeba910b1f0ac7b19f417f6a3952143b00227",
       "language": "pt-BR",
-      "type": "spelling"
+      "type": "spelling",
+      "license": "(LGPL-3.0 OR MPL-2.0)",
+      "source": "http://pt-br.libreoffice.org/projetos/projeto-vero-verificador-ortografico/"
     },
     "pt-PT/index.aff": {
       "size": 95089,
